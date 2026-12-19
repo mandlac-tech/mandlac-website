@@ -10,15 +10,18 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500&display=swap" rel="stylesheet">
 <style>body{margin:0;background:#fff}a{color:#111}a:hover{color:#000}.bw{filter:grayscale(1)}img{max-width:100%}
+@keyframes mpulse{0%,100%{opacity:1}50%{opacity:.25}}
+.anim circle[fill="#F0C944"]{animation:mpulse 2.8s ease-in-out infinite}.anim circle:nth-of-type(2n){animation-delay:.7s}.anim circle:nth-of-type(3n){animation-delay:1.4s}
+@media (prefers-reduced-motion:reduce){.anim *{animation:none!important}}
 @media (max-width:760px){header,section,footer{padding-left:20px!important;padding-right:20px!important}
-section{padding-top:56px!important;padding-bottom:56px!important}nav[aria-label=Main]{gap:16px 22px!important;font-size:14px!important}
-p{font-size:max(15px,0.95em)}}</style>
+section{padding-top:56px!important;padding-bottom:56px!important}nav[aria-label=Main]{gap:14px 20px!important;font-size:14px!important}
+section [style*="repeat(4, minmax(0, 1fr))"]{grid-template-columns:repeat(2,minmax(0,1fr))!important}}</style>
 </head>
 <body>
 <div style="font-family: Inter, system-ui, sans-serif; font-weight: 300; color: #111111; background: #FFFFFF">
 <header style="max-width: 1280px; margin: 0 auto; padding: 28px 40px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
 <a href="index.html" aria-label="Mandlac home" style="display: flex"><img src="images/mandlac-logo.png" alt="Mandlac" style="height: 48px; width: auto; display: block"></a>
-<nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 36px; font-size: 15px; font-weight: 400"><a href="services.html" style="text-decoration: none; display: inline-flex; align-items: center; gap: 8px">What we do</a><a href="industries.html" style="text-decoration: none; display: inline-flex; align-items: center; gap: 8px">Industries</a><a href="about.html" style="text-decoration: none; display: inline-flex; align-items: center; gap: 8px">About</a><a href="insights.html" style="text-decoration: none; display: inline-flex; align-items: center; gap: 8px">Insights</a><a href="contact.html" style="text-decoration: none; display: inline-flex; align-items: center; gap: 8px"><span aria-hidden="true" style="display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #F0C944; flex: 0 0 8px"></span>Contact</a></nav>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 36px; font-size: 15px; font-weight: 400"><a href="services.html" style="text-decoration: none; display: inline-flex; align-items: center; gap: 8px">What we do</a><a href="work.html" style="text-decoration: none; display: inline-flex; align-items: center; gap: 8px">Our work</a><a href="industries.html" style="text-decoration: none; display: inline-flex; align-items: center; gap: 8px">Industries</a><a href="about.html" style="text-decoration: none; display: inline-flex; align-items: center; gap: 8px">About</a><a href="insights.html" style="text-decoration: none; display: inline-flex; align-items: center; gap: 8px">Insights</a><a href="contact.html" style="text-decoration: none; display: inline-flex; align-items: center; gap: 8px"><span aria-hidden="true" style="display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #F0C944; flex: 0 0 8px"></span>Contact</a></nav>
 </header>
 <section style="max-width: 1280px; margin: 0 auto; padding: 100px 40px 80px; display: flex; flex-direction: column; gap: 32px">
 <p style="margin: 0; font-size: 14px; letter-spacing: 0.18em; text-transform: uppercase; color: #707070; display: flex; align-items: center; gap: 12px"><span aria-hidden="true" style="display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #F0C944; flex: 0 0 8px"></span>Contact</p>
@@ -37,7 +40,7 @@ p{font-size:max(15px,0.95em)}}</style>
 <div style="display: flex; flex-direction: column; gap: 8px"><span style="font-size: 14px; letter-spacing: 0.18em; text-transform: uppercase; color: #707070">Email</span><a href="mailto:hello@mandlac.com" style="text-decoration: none; font-size: 22px">hello@mandlac.com</a></div>
 <div style="display: flex; flex-direction: column; gap: 8px"><span style="font-size: 14px; letter-spacing: 0.18em; text-transform: uppercase; color: #707070">Phone</span><a href="tel:+919791245607" style="text-decoration: none; font-size: 22px">+91-9791245607</a></div>
 <div style="display: flex; flex-direction: column; gap: 8px"><span style="font-size: 14px; letter-spacing: 0.18em; text-transform: uppercase; color: #707070">Follow</span><a href="https://www.linkedin.com/company/mandlac-technologies" style="font-size: 18px">LinkedIn →</a></div>
-<div style="margin-top: 16px"><svg role="img" aria-label="Concept sketch turning into a wireframe product" viewBox="0 0 420 260" style="width: 100%; max-width: 460px; height: auto; display: block" fill="none" stroke="#111111" stroke-width="1" font-family="Inter, sans-serif">
+<div style="margin-top: 16px"><svg class="anim" role="img" aria-label="Concept sketch turning into a wireframe product" viewBox="0 0 420 260" style="width: 100%; max-width: 460px; height: auto; display: block" fill="none" stroke="#111111" stroke-width="1" font-family="Inter, sans-serif">
 <g stroke="#C8C8C8" stroke-dasharray="3 5"><path d="M20 210H400M60 30V240"/><path d="M110 200L210 140L310 200"/></g>
 <path d="M110 120L210 60L310 120L210 180Z"/><path d="M110 120V180L210 240V180M310 120V180L210 240"/>
 <path d="M150 120L210 84L270 120L210 156Z" stroke-dasharray="4 4"/>
