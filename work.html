@@ -9,7 +9,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500&display=swap" rel="stylesheet">
-<style>body{margin:0;background:#fff}a{color:#111}a:hover{color:#000}.bw{filter:grayscale(1)}img{max-width:100%}
+<style>.totop{position:fixed;right:24px;bottom:24px;width:52px;height:52px;border-radius:50%;background:#111;color:#fff;border:none;display:flex;align-items:center;justify-content:center;cursor:pointer;opacity:0;pointer-events:none;transform:translateY(10px);transition:opacity .25s,transform .25s;z-index:50;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.totop.show{opacity:1;pointer-events:auto;transform:none}.totop:hover{background:#000}.totop:focus-visible{outline:2px solid #F0C944;outline-offset:3px}
+.totop .d{position:absolute;top:9px;right:11px;width:7px;height:7px;border-radius:50%;background:#F0C944}
+body{margin:0;background:#fff}a{color:#111}a:hover{color:#000}.bw{filter:grayscale(1)}img{max-width:100%}
 @keyframes mpulse{0%,100%{opacity:1}50%{opacity:.25}}
 .anim circle[fill="#F0C944"]{animation:mpulse 2.8s ease-in-out infinite}.anim circle:nth-of-type(2n){animation-delay:.7s}.anim circle:nth-of-type(3n){animation-delay:1.4s}
 @keyframes mdash{to{stroke-dashoffset:-28}}@keyframes mdraw{0%,15%{stroke-dashoffset:130}60%,100%{stroke-dashoffset:0}}@keyframes mspin{to{transform:rotate(360deg)}}
@@ -106,5 +109,6 @@ section [style*="repeat(4, minmax(0, 1fr))"]{grid-template-columns:repeat(2,minm
 <div style="display: flex; gap: 24px"><a href="https://www.linkedin.com/company/mandlac-technologies" style="color: #707070; text-decoration: none">LinkedIn</a><a href="contact.html" style="color: #707070; text-decoration: none">Contact</a></div>
 </footer>
 </div>
-</body>
+<button class="totop" type="button" aria-label="Back to top"><span class="d"></span><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#fff" stroke-width="1.6" aria-hidden="true"><path d="M10 16V4M4.5 9.5L10 4l5.5 5.5"/></svg></button>
+<script>(function(){var b=document.querySelector('.totop');function u(){b.classList.toggle('show',window.scrollY>600)}window.addEventListener('scroll',u,{passive:true});u();b.addEventListener('click',function(){window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})})})();</script></body>
 </html>
