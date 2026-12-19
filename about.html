@@ -61,12 +61,6 @@ section [style*="repeat(4, minmax(0, 1fr))"]{grid-template-columns:repeat(2,minm
 <div style="display: flex; gap: 24px"><a href="https://www.linkedin.com/company/mandlac-technologies" style="color: #707070; text-decoration: none">LinkedIn</a><a href="contact.html" style="color: #707070; text-decoration: none">Contact</a></div>
 </footer>
 </div>
-<script>(function(){var f=document.getElementById('contact-form');if(!f)return;var st=document.getElementById('form-status'),bt=document.getElementById('send-btn');
-f.addEventListener('submit',function(e){e.preventDefault();var fd=new FormData(f);if(fd.get('_honey'))return;var o={};fd.forEach(function(v,k){o[k]=o[k]?o[k]+', '+v:v});
-if(o['Email'])o['_replyto']=o['Email'];bt.disabled=true;bt.style.opacity=.6;st.style.color='#4A4A4A';st.textContent='Sending…';
-fetch('https://formsubmit.co/ajax/hello@mandlac.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(o)})
-.then(function(r){return r.json()}).then(function(d){if(d&&(d.success==='true'||d.success===true)){f.reset();st.style.color='#111';st.innerHTML='<span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:#F0C944;margin-right:10px"></span>Thank you — your message has been sent. We will reply within one business day.'}else{throw new Error(d&&d.message||'error')}})
-.catch(function(){st.style.color='#B00020';st.textContent='Sorry, the message could not be sent. Please email hello@mandlac.com or call +91-9791245607.'})
-.finally(function(){bt.disabled=false;bt.style.opacity=1})})})();</script><button class="totop" type="button" aria-label="Back to top"><span class="d"></span><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#fff" stroke-width="1.6" aria-hidden="true"><path d="M10 16V4M4.5 9.5L10 4l5.5 5.5"/></svg></button>
+<button class="totop" type="button" aria-label="Back to top"><span class="d"></span><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#fff" stroke-width="1.6" aria-hidden="true"><path d="M10 16V4M4.5 9.5L10 4l5.5 5.5"/></svg></button>
 <script>(function(){var b=document.querySelector('.totop');function u(){b.classList.toggle('show',window.scrollY>600)}window.addEventListener('scroll',u,{passive:true});u();b.addEventListener('click',function(){window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})})})();</script></body>
 </html>
